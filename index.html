@@ -2416,5 +2416,20 @@ Minggu: Online Order 24 Jam</p>
             });
         }
     </script>
-
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    ['adminBanner', 'adminToggleBtn', 'addProductCatalogBtn', 'featuredAddBtn', 'galleryAddBtn', 'heroImgEditBtn', 'exportModal']
+      .forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.classList.add('hidden');
+          el.style.display = 'none';
+        }
+      });
+    document.querySelectorAll('[data-editable="true"]').forEach((el) => {
+      el.classList.remove('admin-outline');
+      el.setAttribute('contenteditable', 'false');
+    });
+  });
+</script>
 </body></html>
