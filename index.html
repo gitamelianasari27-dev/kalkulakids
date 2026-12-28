@@ -1921,6 +1921,8 @@ Minggu: Online Order 24 Jam</p>
         }
 
         function toggleAdminMode() {
+            isAdmin = false;
+            return;
             isAdmin = !isAdmin;
             document.getElementById('adminBanner').classList.toggle('hidden', !isAdmin);
             document.getElementById('addProductCatalogBtn').classList.toggle('hidden', !isAdmin);
